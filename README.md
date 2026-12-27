@@ -57,7 +57,7 @@ I am seeking an entry-level role in cybersecurity, particularly in a Security Op
 
 ### SOC Practice
 <div>
-    LetsDefend
+    <img src="https://img.shields.io/badge/SOC%20Practice-LetsDefend-1f6feb?style=for-the-badge" />
 </div>
 
 ## Certifications
